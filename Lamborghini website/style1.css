@@ -5,8 +5,8 @@
     box-sizing: border-box;
 }
 img{
-    height: 100%;
-    width: 100%;
+    /*height: 100%;
+    width: 100%;*/
 }
 html{
     scroll-behavior: smooth;
@@ -97,3 +97,44 @@ section{
     margin-top: 100px;
     margin-left: 30px;
 }
+.specificationname1{
+    font-size: xx-large;
+    margin-top: 240px;
+    margin-left: -500px;
+}
+.specification1{
+    font-size: large;
+    margin-top: 300px;
+    margin-left: -400px;
+}
+.specificationname2{
+    font-size: xx-large;
+    margin-top: 240px;
+    margin-left: -590px;
+}
+.specification2{
+    font-size: large;
+    margin-top: 300px;
+    margin-left: -400px;
+}
+.specificationname3{
+    font-size: xx-large;
+    margin-top: 240px;
+    margin-left: -460px;
+}
+.specification3{
+    font-size: large;
+    margin-top: 300px;
+    margin-left: -400px;
+}
+.specificationname4{
+    font-size: xx-large;
+    margin-top: 240px;
+    margin-left: -220px;
+}
+.specification4{
+    font-size: large;
+    margin-top: 300px;
+    margin-left: -400px;
+}
+
