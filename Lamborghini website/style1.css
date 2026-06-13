@@ -56,7 +56,7 @@ body{
 .navlinks{
     color: rgba(255,255,255,0.95);
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 600;
     font-size: 1.1em;
     padding: 0.75rem 1.0rem;
     border-radius: 25px;
@@ -92,49 +92,297 @@ section{
     font-weight: 600;
     color:white;
 }
-.carname{
-    font-size: 110px;
-    margin-top: 100px;
-    margin-left: 30px;
+.searchbar{
+    margin: 10px 0px;
+    position: relative;
+    margin-right: -300px;
+    margin-left: 80px;
+}
+.searchbar input{
+    width: 250px;
+    background: rgba(255,255,255,0.3);
+    border: none;
+    padding: 3px 12px 3px 15px;
+    border-radius: 99px;
+    outline: 3px solid transparent;
+    transition: 0.3s;
+    font-size: 17px;
+    color: wheat;
+    font-weight: 600;
+}
+.searchbar input::placeholder{
+    color: rgba(255,255,255,0.8);
+    font-size: 17px;
+    font-weight: 500;
+}
+.searchbar input:focus{
+    outline: 3px solid rgba(255,255,255,0.3);
+}
+.searchbar input::-ms-reveal{
+    filter: invert(100%);
+}
+
+.loginpage{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    margin-right: 50px;
+    padding-top: 100px;
+
+}
+.login-form{
+    background: rgba(64, 64, 64, 0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 30px;
+    border-radius: 16px;
+    backdrop-filter: blur(25px);
+    text-align: center;
+    color: white;
+    width: 300px;
+    box-shadow: 0 0 20px 10px rgba(0, 0, 0, 0.15);
+}
+.login-title{
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.input-box{
+    margin: 20px 0;
+    position: relative;
+}
+.input-box input{
+    width: 200px;
+    background: rgba(255,255,255,0.3);
+    border: none;
+    padding: 12px 12px 12px 45px;
+    border-radius: 99px;
+    outline: 3px solid transparent;
+    transition: 0.3s;
+    font-size: 17px;
+    color: wheat;
+    font-weight: 600;
+}
+.input-box input::placeholder{
+    color: rgba(255,255,255,0.8);
+    font-size: 17px;
+    font-weight: 500;
+}
+.input-box input:focus{
+    outline: 3px solid rgba(255,255,255,0.3);
+}
+.input-box input::-ms-reveal{
+    filter: invert(100%);
+}
+.input-box i{
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: rgba(255,255,255,0.8);
+}
+.remember-forgot-box{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 15px;
+}
+.remember-forgot-box label{
+    display: flex;
+    gap: 8px;
+    cursor: pointer;
+}
+.remember-forgot-box input{
+    accent-color: white;
+    cursor: pointer;
+}
+.remember-forgot-box a{
+    color: white;
+    text-decoration: none;
+}
+.remember-forgot-box a:hover{
+    text-decoration: underline;
+}
+.login-btn{
+    width: 100px;
+    padding: 10px 0;
+    background: #2f9cf4;
+    border: none;
+    border-radius: 99px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-btn:hover{
+    background: #0b87ec;
+}
+.register{
+    margin-top: 15px;
+    font-size: 15px;
+}
+.register a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+.register a:hover{
+    text-decoration: underline;
+}
+.carname0{
+    font-size: 120px;
+    font-weight: 700;
+    color: white;
+    margin-top: 50px;
+    margin-top: -470px;
+    margin-left: 60px;
+}
+.carimage0{
+    margin-top: -100px;
+    margin-left: 2%;
+    margin-right: 70%;
+}
+.carname1{
+    font-size: 120px;
+    font-weight: 600;
+    color: white;
+    margin-top: 50px;
+    margin-top: 8%;
+    margin-left: 40px;
 }
 .specificationname1{
     font-size: xx-large;
     margin-top: 240px;
-    margin-left: -500px;
+    margin-left: -550px;
 }
 .specification1{
     font-size: large;
     margin-top: 300px;
     margin-left: -400px;
 }
+.carimage1{
+    margin-top: 130px;
+    margin-left: 160px;
+}
+.Ex-Showroom1{
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 400px;
+    margin-left: -489px;
+}
+.price1{
+    font-size: 50px;
+    font-weight: 550;
+    margin-top: 470px;
+    margin-left: -350px;
+}
+.carname2{
+    font-size: 120px;
+    font-weight: 600;
+    color: white;
+    margin-top: 50px;
+    margin-top: 8%;
+    margin-left: 40px;
+}
 .specificationname2{
     font-size: xx-large;
     margin-top: 240px;
-    margin-left: -590px;
+    margin-left: -650px;
 }
 .specification2{
     font-size: large;
     margin-top: 300px;
     margin-left: -400px;
 }
+.carimage2{
+    margin-top: 134px;
+    margin-left: 250px;
+}
+.Ex-Showroom2{
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 400px;
+    margin-left: -475px;
+}
+.price2{
+    font-size: 50px;
+    font-weight: 550;
+    margin-top: 470px;
+    margin-left: -350px;
+}
+.carname3{
+    font-size: 120px;
+    font-weight: 600;
+    color: white;
+    margin-top: 50px;
+    margin-top: 8%;
+    margin-left: 40px;
+}
 .specificationname3{
     font-size: xx-large;
     margin-top: 240px;
-    margin-left: -460px;
+    margin-left: -515px;
 }
 .specification3{
     font-size: large;
     margin-top: 300px;
     margin-left: -400px;
 }
+.carimage3{
+    margin-top: 134px;
+    margin-left: 30px;
+}
+.Ex-Showroom3{
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 400px;
+    margin-left: -489px;
+}
+.price3{
+    font-size: 50px;
+    font-weight: 550;
+    margin-top: 470px;
+    margin-left: -350px;
+}
+.carname4{
+    font-size: 120px;
+    font-weight: 600;
+    color: white;
+    margin-top: 50px;
+    margin-top: 8%;
+    margin-left: 40px;
+}
 .specificationname4{
     font-size: xx-large;
     margin-top: 240px;
-    margin-left: -220px;
+    margin-left: -240px;
 }
 .specification4{
     font-size: large;
     margin-top: 300px;
     margin-left: -400px;
 }
+.carimage4{
+    margin-top: 134px;
+    margin-left: 150px;
+}
+.Ex-Showroom4{
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 400px;
+    margin-left: -489px;
+}
+.price4{
+    font-size: 50px;
+    font-weight: 550;
+    margin-top: 470px;
+    margin-left: -350px;
+}
+/*
+.carimage{
+    margin-top: 250px;
+    margin-right: 5%;
+    margin-left: 80px;
+}*/
 
